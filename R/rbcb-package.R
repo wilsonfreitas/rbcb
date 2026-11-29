@@ -1,16 +1,4 @@
 #' @keywords internal
-"_PACKAGE"
-
-#' R interface to Brazilian Central Bank RESTful API
-#'
-#' The Brazilian Central Bank API delivers many datasets which regard economic
-#' activity, regional economy, international economy, public finances, credit
-#' indicators and many more.
-#' These datasets can be accessed through \code{rbcb} functions and can be obtained in
-#' different data structures common to R (tibble, data.frame, xts, ...).
-#'
-#' @name rbcb-package
-#' @docType package
 #'
 #' @importFrom httr GET POST verbose add_headers status_code content modify_url
 #' @importFrom httr parse_url headers handle
@@ -23,5 +11,4 @@
 #' @importFrom tibble tibble as_tibble
 #' @importFrom purrr map map_dfr
 #' @importFrom digest digest
-#'
-NULL
+"_PACKAGE"
