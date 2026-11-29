@@ -16,3 +16,4 @@ legacy
 README.rmd
 ^CLAUDE\.md$
 ^\.gitattributes$
+^\.claude$

@@ -1,4 +1,4 @@
-# rbcb (development version)
+# rbcb 0.2.0
 
 * Fix `olinda_get_currency()`: the PTAX OData API now requires dates as MM-DD-YYYY (Issue #67)
 * `sgs()` and `get_series(as = "ts")` no longer fail when the SGS website is down (Issue #66):
