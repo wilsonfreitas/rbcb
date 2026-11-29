@@ -2,12 +2,12 @@
 
 ## Authors
 
-- **Wilson Freitas**. Maintainer.
+- **Wilson Freitas**. Author, maintainer.
 
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/wilsonfreitas/rbcb/blob/v0.2.0/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/wilsonfreitas/rbcb/blob/main/DESCRIPTION)
 
 Freitas W (2026). *rbcb: R Interface to Brazilian Central Bank Web
 Services*. R package version 0.2.0,
