@@ -1,6 +1,6 @@
 # Changelog
 
-## rbcb (development version)
+## rbcb 0.2.0
 
 - Fix
   [`olinda_get_currency()`](https://wilsonfreitas.github.io/rbcb/reference/olinda_get_currency.md):
