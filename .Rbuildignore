@@ -17,3 +17,5 @@ README.rmd
 ^CLAUDE\.md$
 ^\.gitattributes$
 ^\.claude$
+^cran-comments\.md$
+^CRAN-SUBMISSION$
