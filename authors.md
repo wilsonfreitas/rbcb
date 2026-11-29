@@ -7,7 +7,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/wilsonfreitas/rbcb/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/wilsonfreitas/rbcb/blob/v0.2.0/DESCRIPTION)
 
 Freitas W (2026). *rbcb: R Interface to Brazilian Central Bank Web
 Services*. R package version 0.2.0,
